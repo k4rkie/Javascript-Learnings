@@ -1,0 +1,9 @@
+
+body{
+    color: aqua;
+}
+button{
+    background-color: green;
+    color: white;
+    padding: 0.2rem 0.6rem;
+}
